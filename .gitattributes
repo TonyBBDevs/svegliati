@@ -1,0 +1,6 @@
+# Fine riga: LF nel repository e nella cartella di lavoro, così gradlew funziona anche su
+# Linux/macOS (e sui server di F-Droid) qualunque sia l'impostazione di git su Windows.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Schermo di blocco, verticale. Il titolo ha altezza vincolata (peso) così il
+    ridimensionamento automatico del testo lo fa sempre stare nello spazio disponibile.
+    Gli ID sono gli stessi della versione orizzontale (layout-land).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/radice"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/etichetta_prova"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/blocco_prova"
+        android:textColor="@color/testo_secondario"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <io.github.tonybbdevs.svegliati.ui.TestoAdattivo
+        android:id="@+id/titolo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:gravity="center"
+        android:textColor="@color/rosso"
+        android:textStyle="bold"
+        app:testoMax="96sp"
+        app:testoMin="28sp" />
+
+    <TextView
+        android:id="@+id/frase"
+        android:breakStrategy="balanced"
+        android:hyphenationFrequency="none"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textColor="@color/rosso_scuro"
+        android:textSize="24sp" />
+
+    <include
+        layout="@layout/blocco_azioni"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2" />
+</LinearLayout>

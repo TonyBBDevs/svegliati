@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sfondo dei pulsanti normali: grigio scuro arrotondato con effetto al tocco. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/superficie" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+</ripple>

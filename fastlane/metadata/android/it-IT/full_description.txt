@@ -1,0 +1,29 @@
+Apri i social senza pensarci, e mezz'ora dopo sei ancora lì?
+
+Svegliati ti ferma per qualche secondo ogni volta che apri un'app che hai scelto. Uno schermo nero ti chiede: "Sei qui per un messaggio o per scrollare?". Finito il countdown decidi tu: esci, oppure entra lo stesso.
+
+COME FUNZIONA
+• Scegli le app da bloccare tra quelle installate (social, video, giochi…).
+• Quando le apri compare lo schermo di pausa con un countdown da 5 a 60 secondi.
+• Se entri comunque, il countdown della volta dopo raddoppia (fino a 60 secondi). Riparte da capo a mezzanotte. Se rinunci, non cresce.
+• Mentre usi l'app dopo essere entrato non ti disturba più: il blocco ricompare solo quando la riapri.
+
+LE TUE STATISTICHE DI OGGI
+Per ogni app vedi quante volte hai provato ad aprirla, quante volte sei entrato, quante volte hai resistito e per quanti minuti l'hai usata.
+
+PERSONALIZZABILE
+• Titolo e frase dello schermo di pausa, con due stili pronti: uno gentile e uno più diretto.
+• Durata del countdown e aumento del timer, app per app.
+• Interruttore per sospendere il blocco di una singola app.
+
+PRIVACY PRIMA DI TUTTO
+• Nessun dato lascia il telefono: Svegliati non ha nemmeno il permesso di accedere a Internet.
+• Nessuna pubblicità, nessun account, nessuna libreria di analisi.
+• I contatori restano sul telefono e vengono conservati per 30 giorni.
+
+USO DELL'API ACCESSIBILITÀ
+Svegliati usa l'API Accessibilità di Android (AccessibilityService) solo per sapere quale app è in primo piano, così può mostrarti la pausa nel momento in cui la apri e contare tentativi, entrate e tempo di utilizzo delle app che blocchi. Non legge e non salva il contenuto dello schermo, non vede i tuoi messaggi né quello che scrivi. Prima dell'attivazione l'app ti spiega tutto e ti chiede il consenso; puoi disattivare il servizio quando vuoi dalle impostazioni Accessibilità.
+
+Svegliati è un progetto personale, fatto per aiutare le persone e non per guadagnare.
+
+Codice sorgente con licenza GPL-3.0-or-later.

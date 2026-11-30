@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Parte alta della schermata principale:
+    - nome dell'app (tenendolo premuto si apre la diagnostica);
+    - scheda dello stato: verde se il servizio è attivo, rossa con il primo avvio guidato
+      ("1. Scegli le app · 2. Attiva Svegliati") se non lo è;
+    - riepilogo di oggi su tutte le app bloccate.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="8dp"
+    android:paddingTop="24dp"
+    android:paddingEnd="8dp">
+
+    <TextView
+        android:id="@+id/titolo_app"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:accessibilityHeading="true"
+        android:text="@string/app_name"
+        android:textColor="@color/rosso"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- Servizio attivo -->
+    <LinearLayout
+        android:id="@+id/scheda_attiva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_scheda_attiva"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/main_stato_attivo"
+            android:textColor="@color/verde"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/main_stato_attivo_spiega"
+            android:textColor="@color/testo"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- Acceso nelle impostazioni ma il servizio non è in funzione (es. dopo un crash) -->
+    <LinearLayout
+        android:id="@+id/scheda_non_risponde"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_scheda_non_risponde"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/main_stato_non_risponde"
+            android:textColor="@color/arancione"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/main_non_risponde_spiega"
+            android:textColor="@color/testo"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/apri_accessibilita"
+            style="@style/Svegliati.Pulsante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/main_apri_accessibilita" />
+    </LinearLayout>
+
+    <!-- Servizio non attivo: primo avvio guidato -->
+    <LinearLayout
+        android:id="@+id/scheda_non_attiva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_scheda_non_attiva"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/main_stato_non_attivo"
+            android:textColor="@color/rosso"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/main_per_iniziare"
+            android:textColor="@color/testo"
+            android:textSize="15sp" />
+
+        <!-- Passo 1: tocca per scegliere le app (mostra quante sono già scelte) -->
+        <TextView
+            android:id="@+id/passo_scegli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
+            android:textColor="@color/testo"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/main_spiega_attivazione"
+            android:textColor="@color/testo"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/attiva"
+            style="@style/Svegliati.Pulsante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_esci"
+            android:text="@string/main_attiva"
+            android:textColor="@color/nero"
+            android:textStyle="bold" />
+
+        <!-- Solo Android 13+ e installazioni fuori dal Play Store (impostazioni con restrizioni) -->
+        <Button
+            android:id="@+id/link_restrizioni"
+            style="@style/Svegliati.VoceAltro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/main_link_restrizioni"
+            android:textColor="@color/testo_secondario"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- Riepilogo di oggi su tutte le app in lista. TalkBack legge la descrizione intera. -->
+    <LinearLayout
+        android:id="@+id/scheda_oggi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_scheda"
+        android:baselineAligned="false"
+        android:focusable="true"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:importantForAccessibility="noHideDescendants"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/main_oggi_resistito"
+                android:textColor="@color/testo_secondario"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/oggi_resistito"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/verde"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="noHideDescendants"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/main_oggi_tempo"
+                android:textColor="@color/testo_secondario"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/oggi_tempo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/testo"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        style="@style/Svegliati.Sezione"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:accessibilityHeading="true"
+        android:text="@string/main_le_tue_app" />
+</LinearLayout>

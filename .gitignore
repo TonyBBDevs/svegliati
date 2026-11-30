@@ -1,0 +1,20 @@
+# Build e cache
+.gradle/
+build/
+captures/
+.kotlin/
+
+# File locali (percorso SDK, IDE)
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Firma di rilascio: MAI nel repository
+keystore.properties
+upload.properties
+*.jks
+*.keystore
+
+# APK copiati per l'installazione a mano
+/apk/

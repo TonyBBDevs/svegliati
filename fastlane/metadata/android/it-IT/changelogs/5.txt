@@ -1,0 +1,5 @@
+Prima versione pubblica.
+• Scegli le app da bloccare e personalizza testi e timer per ognuna.
+• Countdown che raddoppia a ogni entrata (max 60 s), riparte a mezzanotte.
+• Contatori di oggi: tentativi, entrate, volte in cui hai resistito, minuti.
+• Nessun dato lascia il telefono: niente permesso Internet, niente pubblicità.

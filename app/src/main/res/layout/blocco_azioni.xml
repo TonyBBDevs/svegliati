@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Parte inferiore (o destra) dello schermo di blocco: prima il countdown dentro un
+    anello che si svuota, poi, a zero, i due pulsanti. Sotto, i contatori di oggi.
+    Condivisa tra verticale e orizzontale.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout
+            android:id="@+id/contenitore_countdown"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- L'anello si adatta allo spazio (al massimo 220dp di diametro) -->
+            <io.github.tonybbdevs.svegliati.ui.AnelloCountdown
+                android:id="@+id/anello"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/countdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textColor="@color/rosso"
+                android:textSize="88sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/pulsanti"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityPaneTitle="@string/blocco_pannello_pulsanti"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/esci"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/bg_esci"
+                android:stateListAnimator="@null"
+                android:text="@string/blocco_esci"
+                android:textColor="@color/nero"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/entra"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:minHeight="48dp"
+                android:text="@string/blocco_entra"
+                android:textAllCaps="false"
+                android:textColor="@color/testo_secondario"
+                android:textSize="15sp" />
+
+            <!-- "Se entri, la prossima volta aspetterai 20 secondi." (nascosto se non cresce) -->
+            <TextView
+                android:id="@+id/prossima_volta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:gravity="center"
+                android:textColor="@color/testo_secondario"
+                android:textSize="13sp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/stat_oggi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/testo_secondario"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/stat_resistito"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:textColor="@color/verde"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</LinearLayout>

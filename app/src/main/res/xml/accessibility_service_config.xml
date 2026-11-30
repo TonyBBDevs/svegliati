@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Configurazione minima del servizio di accessibilità:
+    - ascolta SOLO il cambio di finestra in primo piano (typeWindowStateChanged);
+    - non può leggere il contenuto dello schermo (canRetrieveWindowContent="false");
+    - nessun filtro sui tasti;
+    - isAccessibilityTool NON è impostato: Svegliati non è uno strumento per la disabilità.
+    packageNames non è impostato di proposito: dobbiamo sapere anche quando l'utente
+    passa a un'altra app qualsiasi, per chiudere la sessione.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/servizio_descrizione"
+    android:notificationTimeout="100"
+    android:settingsActivity="io.github.tonybbdevs.svegliati.ui.MainActivity" />

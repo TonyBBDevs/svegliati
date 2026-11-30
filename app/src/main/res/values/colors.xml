@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nero">#FF000000</color>
+    <!-- Rosso principale: titolo, countdown, pulsante ESCI -->
+    <color name="rosso">#FFFF1A1A</color>
+    <!-- Rosso scuro per la frase: contrasto ~3.7:1 sul nero, sufficiente per testo grande (24sp) -->
+    <color name="rosso_scuro">#FFC62828</color>
+    <color name="testo">#FFEDEDED</color>
+    <color name="testo_secondario">#FFA0A0A0</color>
+    <color name="superficie">#FF1C1C1C</color>
+    <!-- Bordo dell'anteprima dello schermo di blocco -->
+    <color name="superficie_bordo">#FF3A3A3A</color>
+    <color name="verde">#FF4CAF50</color>
+    <!-- Sfondi delle schede di stato nella schermata principale -->
+    <color name="sfondo_verde">#FF0F2A16</color>
+    <color name="sfondo_rosso">#FF2E0D0D</color>
+    <!-- Stato "acceso ma non risponde" -->
+    <color name="arancione">#FFFFA726</color>
+    <color name="sfondo_arancione">#FF2E1F08</color>
+</resources>

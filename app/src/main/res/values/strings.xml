@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tutti i testi dell'interfaccia. Pronti per una futura traduzione (values-en/strings.xml). -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="it">
+    <!-- Nome del marchio, con il punto esclamativo: icona, titolo, Accessibilità.
+         Dentro le frasi si scrive "Svegliati" senza "!" ("Svegliati è attivo"). -->
+    <string name="app_name">Svegliati!</string>
+
+    <!-- Descrizione mostrata nelle impostazioni Accessibilità -->
+    <string name="servizio_descrizione">Svegliati usa l\'API Accessibilità (AccessibilityService) solo per sapere quale app è in primo piano, così può mostrarti lo schermo di blocco quando apri un\'app che hai scelto di limitare e calcolare tentativi, entrate e tempo di utilizzo.\n\nNon legge e non salva il contenuto dello schermo e non vede cosa scrivi. I dati restano solo su questo telefono e non vengono mai inviati: l\'app non ha nemmeno il permesso di accedere a Internet.</string>
+
+    <!-- Preset dei testi. "Gentile" è il predefinito e si usa quando i campi sono vuoti. -->
+    <string name="preset_gentile_titolo">EHI, SVEGLIATI</string>
+    <string name="preset_gentile_frase">Sei qui per un messaggio o per scrollare?</string>
+    <string name="preset_brutale_titolo">COGLIONE, SVEGLIATI</string>
+    <string name="preset_brutale_frase">Sei qui per un messaggio o per scrollare?</string>
+
+    <!-- Schermo di blocco -->
+    <string name="blocco_esci">ESCI</string>
+    <string name="blocco_entra">Entra lo stesso</string>
+    <string name="blocco_prova">Modalità prova</string>
+    <!-- %1$s = durata con il plurale giusto, es. "20 secondi" -->
+    <string name="blocco_prossima_volta">Se entri, la prossima volta aspetterai %1$s.</string>
+    <!-- TalkBack: titolo della finestra, annunciato quando compare lo schermo di blocco -->
+    <string name="blocco_titolo_finestra">Pausa di %1$s prima di aprire l\'app</string>
+    <!-- TalkBack: annunciato quando compaiono ESCI ed "Entra lo stesso" -->
+    <string name="blocco_pannello_pulsanti">Pausa finita: puoi uscire o entrare lo stesso</string>
+    <plurals name="blocco_secondi_rimasti">
+        <item quantity="one">%d secondo rimasto</item>
+        <item quantity="many">%d secondi rimasti</item>
+        <item quantity="other">%d secondi rimasti</item>
+    </plurals>
+
+    <!-- Contatori (schermo di blocco e schermata principale) -->
+    <string name="stat_oggi">Oggi: %1$s</string>
+    <string name="stat_separatore">" · "</string>
+    <plurals name="stat_tentativi">
+        <item quantity="one">%d tentativo</item>
+        <item quantity="many">%d tentativi</item>
+        <item quantity="other">%d tentativi</item>
+    </plurals>
+    <plurals name="stat_entrate">
+        <item quantity="one">entrato %d volta</item>
+        <item quantity="many">entrato %d volte</item>
+        <item quantity="other">entrato %d volte</item>
+    </plurals>
+    <string name="stat_nessuna_entrata">non hai ancora ceduto</string>
+    <string name="stat_minuti">%d min</string>
+    <string name="stat_meno_di_un_minuto">meno di 1 min</string>
+    <plurals name="stat_resistito">
+        <item quantity="one">Hai resistito %d volta</item>
+        <item quantity="many">Hai resistito %d volte</item>
+        <item quantity="other">Hai resistito %d volte</item>
+    </plurals>
+
+    <!-- Schermata principale -->
+    <string name="main_sottotitolo">Ti ferma qualche secondo prima di aprire le app che scegli, così puoi decidere se ti serve davvero.</string>
+    <string name="main_stato_attivo">Svegliati è attivo</string>
+    <string name="main_stato_attivo_spiega">Ti fermo qualche secondo quando apri le app qui sotto.</string>
+    <string name="main_stato_non_attivo">Svegliati non è attivo</string>
+    <string name="main_stato_non_risponde">Svegliati non risponde</string>
+    <string name="main_non_risponde_spiega">È acceso nelle impostazioni, ma il servizio si è fermato e le app non vengono bloccate. Spegnilo e riaccendilo in Accessibilità.</string>
+    <string name="main_apri_accessibilita">Apri Accessibilità</string>
+    <string name="main_per_iniziare">Ti fermo qualche secondo prima di aprire le app che scegli. Per iniziare:</string>
+    <string name="main_passo_scegli">1. Scegli le app da bloccare</string>
+    <plurals name="main_passo_scelte">
+        <item quantity="one">1. Hai scelto %d app ✓</item>
+        <item quantity="many">1. Hai scelto %d app ✓</item>
+        <item quantity="other">1. Hai scelto %d app ✓</item>
+    </plurals>
+    <string name="main_spiega_attivazione">2. Attiva Svegliati nelle impostazioni Accessibilità del telefono.</string>
+    <string name="main_attiva">Attiva Svegliati</string>
+    <string name="main_oggi_resistito">Oggi hai resistito</string>
+    <plurals name="main_oggi_volte">
+        <item quantity="one">%d volta</item>
+        <item quantity="many">%d volte</item>
+        <item quantity="other">%d volte</item>
+    </plurals>
+    <string name="main_oggi_tempo">Oggi sulle app bloccate</string>
+    <!-- Letto da TalkBack al posto delle due colonne del riepilogo di oggi -->
+    <string name="main_oggi_descrizione">Oggi hai resistito %1$s, %2$s sulle app bloccate.</string>
+    <plurals name="durata_minuti">
+        <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minuti</item>
+        <item quantity="other">%d minuti</item>
+    </plurals>
+    <string name="main_le_tue_app">Le app che blocchi</string>
+    <string name="main_altro">Altro</string>
+    <string name="main_informazioni">Informazioni</string>
+    <string name="main_aggiungi_app">Aggiungi app</string>
+    <string name="main_nessuna_app">Nessuna app bloccata. Tocca «Aggiungi app» per sceglierne una.</string>
+    <string name="main_app_disattivata">Blocco disattivato</string>
+    <string name="main_app_non_installata">Non installata. Tocca per rimuoverla dalla lista.</string>
+    <string name="main_predefinite">Impostazioni predefinite</string>
+    <string name="main_prova_blocco">Prova lo schermo di blocco</string>
+    <string name="main_info_app">Info app</string>
+    <!-- Aiuto per le "impostazioni con restrizioni" (solo installazioni fuori dal Play Store).
+         Le parole tra «» sono quelle che mostra Android: se cambiano, aggiornale qui. -->
+    <string name="main_aiuto_titolo">«All\'app è stato negato l\'accesso»?</string>
+    <string name="main_aiuto_testo">Non è un errore di Svegliati. Android blocca per sicurezza le app installate da un file APK o da uno store diverso dal Play Store, finché non le sblocchi tu. Si fa una volta sola:\n\n1. Nella finestra «All\'app è stato negato l\'accesso» tocca «Chiudi».\n2. Torna qui e tocca «Info app» qui sotto.\n3. Tocca il menu ⋮ in alto a destra e scegli «Consenti impostazioni con restrizioni». Il telefono può chiederti il PIN o l\'impronta.\n4. Torna in Accessibilità e attiva Svegliati.\n\nSe nel menu ⋮ la voce non c\'è, prima prova ad attivare Svegliati in Accessibilità: compare dopo il primo tentativo.</string>
+    <string name="main_link_restrizioni">Ti dice «All\'app è stato negato l\'accesso»?</string>
+    <string name="chiudi">Chiudi</string>
+    <!-- Schermata di consenso (prominent disclosure richiesta da Google Play) -->
+    <string name="consenso_titolo">Prima di attivare Svegliati</string>
+    <string name="consenso_intro">Per funzionare, Svegliati usa l\'API Accessibilità di Android (AccessibilityService). Ecco esattamente cosa fa e cosa non fa.</string>
+    <string name="consenso_cosa_fa_titolo">A cosa serve</string>
+    <string name="consenso_cosa_fa">• Sapere quale app è in primo piano, per mostrarti lo schermo di blocco quando apri un\'app che hai scelto di bloccare.\n• Con la stessa informazione, contare tentativi, entrate e tempo di utilizzo delle app che blocchi.</string>
+    <string name="consenso_cosa_non_fa_titolo">Cosa NON fa</string>
+    <string name="consenso_cosa_non_fa">• Non legge e non salva il contenuto dello schermo: niente messaggi, post, foto o testo che scrivi.\n• Delle app che non blocchi non salva nulla: le usa solo per capire che hai cambiato app.\n• Non fa nulla al posto tuo e non tocca le altre app.</string>
+    <string name="consenso_dati_titolo">I tuoi dati</string>
+    <string name="consenso_dati">• Restano solo su questo telefono e non vengono mai inviati a nessuno: Svegliati non ha nemmeno il permesso di accedere a Internet.\n• Niente pubblicità, niente account, niente analisi.\n• Puoi cancellarli in qualsiasi momento cancellando i dati dell\'app o disinstallandola.</string>
+    <string name="consenso_dopo">Se tocchi «Accetto» si aprono le impostazioni Accessibilità: lì cerca Svegliati e attivalo. Puoi disattivarlo quando vuoi dalle stesse impostazioni.</string>
+    <string name="consenso_accetto">Accetto</string>
+    <string name="consenso_no_grazie">No, grazie</string>
+
+    <!-- Aiuto secondario: impostazioni con restrizioni (solo APK / F-Droid) -->
+    <string name="aiuto_restrizioni_pulsante">Non riesci ad attivarlo?</string>
+
+    <!-- Schermata Informazioni -->
+    <string name="info_titolo">Informazioni</string>
+    <string name="info_versione">Versione %1$s</string>
+    <string name="info_privacy_titolo">Privacy</string>
+    <string name="info_privacy">• Nessun dato lascia il telefono: Svegliati non ha nemmeno il permesso di accedere a Internet.\n• Niente pubblicità, niente account, niente analisi.\n• Usa l\'API Accessibilità solo per sapere quale app è in primo piano. Non legge il contenuto dello schermo e non vede cosa scrivi.\n• I contatori delle app che blocchi restano sul telefono per 30 giorni.</string>
+    <string name="info_cancella_titolo">Cancellare i dati</string>
+    <string name="info_cancella">Per cancellare tutto: Impostazioni del telefono → App → Svegliati → Spazio di archiviazione → Cancella dati. Oppure disinstalla l\'app.</string>
+    <string name="info_licenza_titolo">Licenza</string>
+    <string name="info_licenza">Svegliati è software libero, distribuito con licenza GNU GPL versione 3 o successiva: puoi usarlo, studiarlo, modificarlo e ridistribuirlo. È fornito senza alcuna garanzia.</string>
+    <string name="info_scopo">Svegliati è un progetto personale, fatto per aiutare le persone e non per guadagnare.</string>
+    <string name="info_apri_privacy">Informativa sulla privacy completa</string>
+    <string name="info_url_privacy" translatable="false">https://tonybbdevs.github.io/svegliati/privacy.html</string>
+    <!-- Email pubblica. Vuota = la sezione "Manda un commento" non si vede. -->
+    <string name="info_email" translatable="false">tonybbdevs@gmail.com</string>
+    <string name="info_commento_titolo">Hai un commento?</string>
+    <string name="info_commento">Qualcosa non funziona o hai un\'idea? Si apre la tua app di posta con un messaggio già pronto per %1$s: lo leggi, lo cambi come vuoi e decidi tu se inviarlo.</string>
+    <string name="info_manda_commento">Manda un commento</string>
+    <string name="commento_oggetto">Commento su Svegliati!</string>
+    <string name="commento_testo">Scrivi qui il tuo commento:\n\n\n\nQueste righe aiutano a capire i problemi. Puoi cancellarle.\nVersione di Svegliati: %1$s\nVersione di Android: %2$s\nTelefono: %3$s</string>
+    <string name="commento_senza_posta_titolo">Nessuna app di posta</string>
+    <string name="commento_senza_posta">Su questo telefono non c\'è un\'app di posta. Puoi scrivere a:\n\n%1$s</string>
+    <string name="commento_copia">Copia indirizzo</string>
+    <string name="info_codice_titolo">Codice sorgente</string>
+    <string name="info_codice">Il codice di Svegliati è pubblico: chiunque può controllare che fa solo quello che dice.</string>
+    <string name="info_apri_codice">Apri su GitHub</string>
+    <string name="info_url_codice" translatable="false">https://github.com/TonyBBDevs/svegliati</string>
+    <string name="info_copyright" translatable="false">© 2026 TonyBBDevs · GPL-3.0-or-later</string>
+
+    <!-- Scelta delle app -->
+    <string name="scelta_titolo">Scegli le app da bloccare</string>
+    <string name="scelta_spiegazione">Tocca un\'app per aggiungerla o toglierla. In cima trovi quelle già scelte e quelle consigliate. Le app aggiunte usano le impostazioni predefinite; puoi cambiarle dopo, app per app.</string>
+    <string name="scelta_filtro">Cerca un\'app</string>
+    <string name="scelta_caricamento">Carico le app installate…</string>
+    <string name="scelta_nessun_risultato">Nessuna app trovata.</string>
+    <string name="scelta_consigliata">Consigliata: spesso si apre per abitudine</string>
+    <plurals name="scelta_contatore">
+        <item quantity="one">%d app selezionata</item>
+        <item quantity="many">%d app selezionate</item>
+        <item quantity="other">%d app selezionate</item>
+    </plurals>
+
+    <!-- Impostazioni di un\'app e impostazioni predefinite -->
+    <string name="imp_titolo_predefinite">Impostazioni predefinite</string>
+    <string name="imp_spiega_predefinite">Valgono per ogni app che aggiungi da ora in poi. Le app già in lista mantengono le loro impostazioni.</string>
+    <string name="imp_sezione_testi">Testi dello schermo di blocco</string>
+    <string name="imp_campo_titolo">Titolo</string>
+    <string name="imp_campo_frase">Frase</string>
+    <string name="imp_campi_vuoti">Se lasci un campo vuoto si usa il testo predefinito.</string>
+    <string name="imp_preset_gentile">Gentile</string>
+    <string name="imp_preset_brutale">Brutale</string>
+    <string name="imp_sezione_timer">Timer</string>
+    <string name="imp_durata_base">Durata base: %1$s</string>
+    <plurals name="durata_secondi">
+        <item quantity="one">%d secondo</item>
+        <item quantity="many">%d secondi</item>
+        <item quantity="other">%d secondi</item>
+    </plurals>
+    <string name="imp_aumento_titolo">Aumento del timer</string>
+    <string name="imp_aumento_mai">Mai</string>
+    <string name="imp_aumento_ogni_entrata">Ogni volta che entro</string>
+    <string name="imp_spiega_aumento">Raddoppia a ogni «Entra lo stesso» di oggi, fino a 60 secondi. Rinunciare non lo fa crescere; a mezzanotte riparte da capo.</string>
+    <!-- %1$s = durate separate da imp_esempio_separatore, es. "10 → 20 → 40 → 60" -->
+    <string name="imp_esempio_aumento">Con questa durata: %1$s s</string>
+    <string name="imp_esempio_separatore">" → "</string>
+    <string name="imp_anteprima_descrizione">Anteprima dello schermo di blocco. Tocca per provarlo a schermo intero.</string>
+    <string name="imp_anteprima_suggerimento">Anteprima · tocca per provarla a schermo intero</string>
+    <string name="imp_prossimo_blocco">Oggi il prossimo blocco durerà %1$s.</string>
+    <string name="imp_blocco_attivo">Blocco attivo</string>
+    <string name="imp_prova">Prova il blocco con queste impostazioni</string>
+    <string name="imp_rimuovi">Rimuovi app</string>
+    <string name="imp_rimuovi_conferma_titolo">Rimuovere %1$s?</string>
+    <string name="imp_rimuovi_conferma_testo">Svegliati smetterà di bloccare questa app. Puoi aggiungerla di nuovo quando vuoi.</string>
+    <string name="imp_rimuovi_si">Rimuovi</string>
+    <string name="annulla">Annulla</string>
+
+    <!-- Diagnostica (tieni premuto il titolo nella schermata principale) -->
+    <string name="diagnostica_titolo">Diagnostica</string>
+    <string name="diagnostica_spiegazione">Ultimi eventi ricevuti dal servizio, dal più recente. Restano solo in memoria e non vengono mai salvati né inviati.</string>
+    <string name="diagnostica_vuota">Ancora nessun evento. Apri qualche app e torna qui.</string>
+    <string name="diagnostica_testo">%1$s\n\n%2$s</string>
+    <string name="diagnostica_copia">Copia</string>
+    <string name="diagnostica_copiata">Copiato negli appunti</string>
+
+    <string name="errore_impostazioni_non_trovate">Impossibile aprire le impostazioni su questo telefono.</string>
+    <string name="errore_nessun_browser">Nessun browser trovato per aprire la pagina.</string>
+</resources>

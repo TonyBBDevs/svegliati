@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Sito GitHub Pages: online vanno solo la pagina iniziale e l'informativa sulla privacy.
+# Le guide tecniche restano leggibili su GitHub ma non diventano pagine del sito.
+title: Svegliati!
+lang: it
+exclude:
+  - fdroid.md
+  - firma-e-rilascio.md
+  - screenshot.md

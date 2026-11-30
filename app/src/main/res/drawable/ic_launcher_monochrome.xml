@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Icona a tema (Android 13+): il sistema la colora con un solo colore, quindi conta solo la
+    forma. Occhio pieno con la pupilla "bucata" (evenOdd) e il "!" pieno dentro il buco:
+    lo stesso disegno di ic_launcher_foreground in negativo.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.6667"
+        android:scaleY="0.6667"
+        android:translateX="18"
+        android:translateY="18">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M16,54 Q54,16 92,54 Q54,92 16,54 Z M35,54 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M50,45 a4,4 0 0,1 8,0 L58,54 a4,4 0 0,1 -8,0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M49.7,65 a4.3,4.3 0 1,0 8.6,0 a4.3,4.3 0 1,0 -8.6,0 Z" />
+    </group>
+</vector>

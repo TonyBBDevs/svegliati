@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Attributi di TestoAdattivo (titolo dello schermo di blocco) -->
+    <declare-styleable name="TestoAdattivo">
+        <attr name="testoMin" format="dimension" />
+        <attr name="testoMax" format="dimension" />
+    </declare-styleable>
+</resources>
